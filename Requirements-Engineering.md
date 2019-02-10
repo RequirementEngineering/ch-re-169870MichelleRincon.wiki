@@ -44,11 +44,17 @@ The activities are organized as an iterative process around a **spiral**.
 
 
 ## Requirements elicitation
+### Requirements elicitation techniques
+### Stories and scenarios
 
 ## Requirements specification
+### Natural language specification
+### Structured specifications
+### Use cases
+### The software requirements document
 
 ## Requirements validation
 
 ## Requirements change
-
-
+### Requirements management planning
+### Requirements change management
