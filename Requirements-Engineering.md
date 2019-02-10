@@ -16,6 +16,16 @@ New requirements have to be established and changes made to the system. This del
 
 ### Non-functional requirements
 These are constraints on the services or functions offered by the system.
+Are requirements that are not directly concerned with the specific services delivered by the system to its users. 
+
+* Are often more critical that individual functional requirements.
+*  May affect the overall architecture of a system rather that the individual components.
+
+Classification of non-functional requirements:
+
+* Product requirements: Specify or constrain the runtime behavior of the software. Usability requirements; efficiency requirements; dependability requirements; security requirements.
+* Organizational requirements: Are broad system requirements derived from policies and procedures in the customer's and developer's organizations. Environmental requirements; operational requirements; developments requirements.
+*External requirements: This broad heading covers all requirement process. Regulatory requirements; ethical requirements; legislative requirements.
 
 ## Requirements engineering processes
 
