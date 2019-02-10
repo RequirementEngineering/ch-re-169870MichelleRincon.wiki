@@ -25,9 +25,23 @@ Classification of non-functional requirements:
 
 * Product requirements: Specify or constrain the runtime behavior of the software. Usability requirements; efficiency requirements; dependability requirements; security requirements.
 * Organizational requirements: Are broad system requirements derived from policies and procedures in the customer's and developer's organizations. Environmental requirements; operational requirements; developments requirements.
-*External requirements: This broad heading covers all requirement process. Regulatory requirements; ethical requirements; legislative requirements.
+* External requirements: This broad heading covers all requirement process. Regulatory requirements; ethical requirements; legislative requirements.
 
 ## Requirements engineering processes
+Requirements engineering involves three key activities:
+
+* Elicitation and analysis: discovering requirements by interacting with stakeholders.
+* Specification: converting these requirements into a standard form.
+* Validation: checking that the requirements actually define the system that customer wants.
+
+The activities are organized as an iterative process around a **spiral**. 
+
+### Spiral Model 
+
+* Accommodates approaches to development where the requirements are developed to different level of detail.
+* The number of iterations around the spiral; cam vary so that the spiral can be exited after some or all of the user requirements have been elicited.
+* Agile development can be used instead of prototyping so that the requirements and the system implementation are developed together.
+
 
 ## Requirements elicitation
 
