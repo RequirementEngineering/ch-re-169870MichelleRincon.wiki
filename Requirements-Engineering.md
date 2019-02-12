@@ -1,4 +1,7 @@
 # Chapter Four: Requirements Engineering
+
+**MIND MAP:** http://www.xmind.net/m/6AWY 
+
 Requirements for a system are the descriptions of the services that a system should provide and the constraints on its operation.
 
 Requirements engineering: process of finding out, analyzing, documenting and checking the needs of customers for a system.
