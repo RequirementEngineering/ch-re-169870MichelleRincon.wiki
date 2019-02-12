@@ -47,8 +47,26 @@ The activities are organized as an iterative process around a **spiral**.
 
 
 ## Requirements elicitation
+The aims of elicitation are to understand thework that stackholders do and how they might use a new system.
+
+The requirements elicitation and analysis process:
+1. Requirements discovery and understanding.
+2. Requirements classification and organization.
+3. Requirements prioritization and negotiation.
+4. Requirements documentation.
+
 ### Requirements elicitation techniques
+There are two fundamental approaches to requirements elicitation: 
+1. Interviewing, where you talk to people about what they do.
+2. Observation or ethnograpy, where you watch people doing their job to see what artifacts they use, hoy thew use them, and so on.
+
 ### Stories and scenarios
+A scenario may include:
+1. A description of what the system and users expect when the scenario starts. 
+2. A description of the normal flow of events in the scenario.
+3. A description of what can go wrong and how resulting problems can be handled.
+4. Information about other activities that might be going on at the same time.
+5. A description  of the system state when the scenario ends.
 
 ## Requirements specification
 ### Natural language specification
